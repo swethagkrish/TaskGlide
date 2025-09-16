@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  api:
+    build: ./services/api
+    image: taskglide-api:dev
+    ports:
+      - "8080:8080"

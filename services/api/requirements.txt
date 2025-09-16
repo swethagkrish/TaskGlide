@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+PyJWT==2.9.0
+# Note: 'bson' comes from pymongo if needed later; for this demo route we use ObjectId only.
+pymongo==4.9.1
+python-multipart==0.0.9
